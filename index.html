@@ -4,11 +4,253 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hamam Böceği: 81 İl</title>
-<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;line-height:1.6;color:#222}a{color:#0a6}</style>
+<meta name="description" content="Terlik peşinde, 81 il önünde! Türkiye'nin 81 ilinde koşan bir hamam böceğinin sonsuz koşu oyunu. Üyelik yok, zorunlu reklam yok.">
+<meta property="og:title" content="Hamam Böceği: 81 İl">
+<meta property="og:description" content="Terlik peşinde, 81 il önünde!">
+<meta property="og:image" content="https://mesut420.github.io/img/tanitim.jpg">
+<meta name="theme-color" content="#1c8ff0">
+<link rel="icon" href="img/simge.png">
+<link rel="apple-touch-icon" href="img/simge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Paytone+One&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12305a;--navy2:#0a2d57;--blue:#1c8ff0;--blue2:#0f63b8;--yel:#ffd21f;--org:#ff7a1a;--grn:#46c81e;--pur:#8c3fe0;--red:#f02c41;--sky:#f3f9ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Baloo 2','Trebuchet MS',sans-serif;font-weight:700;color:var(--navy);background:var(--sky);-webkit-font-smoothing:antialiased;line-height:1.45;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.disp{font-family:'Paytone One','Arial Rounded MT Bold','Arial Black',sans-serif;font-weight:400;letter-spacing:.2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* Bayrak süsü */
+.bunting{height:34px;background:
+  conic-gradient(from 150deg at 50% 0,var(--red) 0 60deg,transparent 0) 0 0/56px 34px,
+  conic-gradient(from 150deg at 50% 0,var(--yel) 0 60deg,transparent 0) 28px 0/56px 34px;
+  background-repeat:repeat-x;filter:drop-shadow(0 3px 0 rgba(10,45,87,.18));position:relative;z-index:2}
+.bunting.b2{background:
+  conic-gradient(from 150deg at 50% 0,var(--grn) 0 60deg,transparent 0) 0 0/56px 34px,
+  conic-gradient(from 150deg at 50% 0,var(--org) 0 60deg,transparent 0) 28px 0/56px 34px;background-repeat:repeat-x}
+.rope{height:4px;background:var(--navy2);opacity:.35}
+
+/* Üst */
+.hero{background:linear-gradient(180deg,#2ea3ff 0%,var(--blue) 45%,var(--blue2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:80px;background:var(--sky);clip-path:ellipse(70% 100% at 50% 100%)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0 6px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:48px;height:48px;border-radius:14px;border:3px solid #fff;box-shadow:0 4px 0 var(--navy2)}
+.brand span{font-size:20px;text-shadow:0 3px 0 var(--navy2)}
+.nav a.lnk{font-size:15px;text-decoration:none;opacity:.92}
+.nav a.lnk:hover{opacity:1;text-decoration:underline}
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:30px 0 120px;position:relative;z-index:1}
+.title{font-size:clamp(54px,8vw,96px);line-height:.95;color:#fff;
+  text-shadow:0 5px 0 var(--navy2),3px 3px 0 var(--navy2),-3px 3px 0 var(--navy2),3px -2px 0 var(--navy2),-3px -2px 0 var(--navy2)}
+.title .y{color:var(--yel);display:block}
+.tag{display:inline-block;margin:22px 0 18px;background:var(--red);color:#fff;font-size:clamp(18px,2.4vw,24px);padding:10px 22px;border-radius:18px;border:3px solid #fff;box-shadow:0 5px 0 var(--navy2);transform:rotate(-2deg)}
+.lead{font-size:clamp(18px,2vw,21px);font-weight:600;max-width:30em;opacity:.97}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:19px;padding:14px 26px;border-radius:20px;border:3px solid #fff;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn.org{background:linear-gradient(180deg,#ff9a3c,var(--org));color:#fff;box-shadow:0 6px 0 #b84a00}
+.btn.ghost{background:rgba(10,45,87,.28);color:#fff;box-shadow:0 6px 0 rgba(10,45,87,.45)}
+.btn svg{width:24px;height:24px}
+.soon{font-size:14px;opacity:.9;font-weight:600}
+.phone{justify-self:center;width:min(330px,80vw);aspect-ratio:9/16;border-radius:38px;border:7px solid #fff;box-shadow:0 14px 0 var(--navy2),0 30px 60px rgba(0,0,0,.25);overflow:hidden;transform:rotate(3deg);position:relative;background:var(--navy)}
+.phone img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .8s}
+.phone img.on{opacity:1}
+.coin{position:absolute;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6a8,var(--yel) 45%,#e0a400);border:4px solid #b07800;display:grid;place-items:center;color:#a06a00;font-size:30px;box-shadow:0 5px 0 rgba(10,45,87,.35);animation:bob 3s ease-in-out infinite}
+.coin.c1{left:-26px;top:16%}.coin.c2{right:-20px;bottom:18%;animation-delay:-1.4s;width:50px;height:50px;font-size:24px}
+@keyframes bob{50%{transform:translateY(-12px) rotate(10deg)}}
+
+/* Bölümler */
+section{padding:70px 0}
+.h2{font-size:clamp(34px,4.6vw,50px);text-align:center;line-height:1.05}
+.h2 small{display:block;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:18px;color:var(--blue2);margin-bottom:8px;letter-spacing:1.5px;text-transform:uppercase}
+.sub{text-align:center;font-weight:600;color:#3d5b80;max-width:36em;margin:14px auto 0;font-size:18px}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border-radius:26px;padding:26px 24px 24px;border:3px solid var(--navy);box-shadow:0 7px 0 var(--navy);position:relative}
+.card .ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;border:3px solid var(--navy);box-shadow:0 4px 0 var(--navy);margin-bottom:16px;font-size:32px}
+.card h3{font-size:24px;margin-bottom:8px}
+.card ul{list-style:none;font-weight:600;color:#3d5b80;font-size:16.5px}
+.card li{padding-left:22px;position:relative;margin:6px 0}
+.card li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--yel);border:2px solid var(--navy)}
+.i1{background:var(--org)}.i2{background:var(--grn)}.i3{background:var(--pur)}
+
+.strip{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;position:relative}
+.strip .h2 small{color:var(--yel)}
+.strip .sub{color:#b9cde6}
+.shots{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 22px 30px;margin:0 -22px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.shot{flex:0 0 240px;scroll-snap-align:center;border-radius:28px;border:5px solid #fff;overflow:hidden;box-shadow:0 9px 0 rgba(0,0,0,.35);background:var(--navy);transition:transform .2s}
+.shot:nth-child(odd){transform:rotate(-1.5deg)}.shot:nth-child(even){transform:rotate(1.5deg)}
+.shot:hover{transform:rotate(0) translateY(-6px)}
+.shot figcaption{font-size:16px;text-align:center;padding:8px 6px 10px;background:#fff;color:var(--navy)}
+
+.cities{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:34px}
+.city{background:#fff;border:3px solid var(--navy);border-radius:999px;padding:6px 16px;font-size:16px;box-shadow:0 4px 0 var(--navy)}
+.city:nth-child(4n+1){background:#fff3c2}.city:nth-child(4n+2){background:#dff6d4}.city:nth-child(4n+3){background:#ffe0cc}.city:nth-child(4n){background:#e9dcff}
+.city.more{background:var(--blue);color:#fff}
+
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.pill{display:flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:18px 20px;border:3px solid var(--navy);box-shadow:0 6px 0 var(--navy);font-size:18px}
+.pill b{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;border:3px solid var(--navy)}
+
+.final{background:linear-gradient(180deg,#ffdd3c,var(--yel));text-align:center;border-top:4px solid var(--navy)}
+.final .h2{color:var(--navy)}
+.final img.big{width:120px;height:120px;border-radius:32px;border:5px solid #fff;box-shadow:0 8px 0 var(--navy);margin:0 auto 22px}
+.final .ctas{justify-content:center}
+.final .btn.ghost{background:var(--navy);box-shadow:0 6px 0 #04162d}
+
+footer{background:var(--navy2);color:#b9cde6;font-size:15px;font-weight:600;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between;align-items:center}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#fff}footer a:hover{text-decoration:underline}
+
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr;text-align:center;padding-bottom:110px}
+  .lead{margin:0 auto}.ctas{justify-content:center}
+  .phone{width:min(280px,72vw);margin-top:10px}
+  .cards,.promise{grid-template-columns:1fr}
+  .nav a.lnk{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<h1>Hamam Böceği: 81 İl</h1>
-<p>Türkiye'nin 81 ilinde koşan bir hamam böceğinin sonsuz koşu oyunu.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.hamambocegi81.game">Google Play</a> · <a href="https://sites.google.com/view/hamambocegi81">Gizlilik politikası</a></p>
+
+<header class="hero">
+  <div class="bunting"></div>
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="#"><img src="img/simge.png" alt=""><span class="disp">Hamam Böceği</span></a>
+      <a class="lnk" href="https://sites.google.com/view/hamambocegi81">Gizlilik politikası</a>
+    </div>
+    <div class="hero-in">
+      <div>
+        <h1 class="title disp">HAMAM <span class="y">BÖCEĞİ</span></h1>
+        <div class="tag disp">81 İL · TEK KOŞU</div>
+        <p class="lead">Terlik havada, böcek yolda! İstiklal'in tramvay raylarından Kapadokya'nın balonlarına, Trabzon'un hamsi yağmurundan Erzurum'un karına kadar durmadan koş.</p>
+        <div class="ctas">
+          <a class="btn org disp" href="#oyna">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.5-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+            Yakında
+          </a>
+          <span class="soon">Google Play ve App Store'a geliyor</span>
+        </div>
+      </div>
+      <div class="phone" id="phone" aria-label="Oyundan ekran görüntüleri">
+        <img class="on" src="img/oyun-1-istanbul.jpg" alt="İstanbul'da İstiklal Caddesi'nde koşu">
+        <img src="img/oyun-4-kapadokya.jpg" alt="Kapadokya'da balonların altında koşu" loading="lazy">
+        <img src="img/oyun-5-trabzon.jpg" alt="Trabzon'da koşu" loading="lazy">
+        <img src="img/oyun-6-erzurum.jpg" alt="Erzurum'da karlı yolda koşu" loading="lazy">
+        <span class="coin c1 disp" aria-hidden="true">₺</span>
+        <span class="coin c2 disp" aria-hidden="true">₺</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2 disp"><small>Nasıl oynanır</small>Kay, zıpla, eğil, kaç!</h2>
+    <p class="sub">Üç şeritte terlikten kaçarken altınları topla, ilden ile geç.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ic i1" aria-hidden="true">🛹</div>
+        <h3 class="disp">Koş, zıpla, eğil</h3>
+        <ul>
+          <li>Üç şeritte kay, araçların üstüne çık</li>
+          <li>Kaykaya bin, mıknatısı kap, kanatla uç</li>
+          <li>Gizli alt yollar ve il sırları</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ic i2" aria-hidden="true">🗺️</div>
+        <h3 class="disp">Türkiye'yi gez</h3>
+        <ul>
+          <li>81 il, 81 yöresel hatıra</li>
+          <li>Bölge albümlerini tamamla</li>
+          <li>İl Turu ve Günün Yolu</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ic i3" aria-hidden="true">🧢</div>
+        <h3 class="disp">Tarzını seç</h3>
+        <ul>
+          <li>Kasketten damat gözlüğüne kıyafetler</li>
+          <li>Kendi hareketi olan kaykaylar</li>
+          <li>Üç haftada bir yeni sezon</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="rope"></div>
+  <div class="wrap">
+    <h2 class="h2 disp"><small>Oyundan kareler</small>Her il kendi sokağında</h2>
+    <p class="sub">Simge yapılar, yöresel engeller, her bölgenin kendi sürprizi.</p>
+    <div class="shots">
+      <figure class="shot"><img src="img/oyun-1-istanbul.jpg" alt="İstanbul" loading="lazy"><figcaption class="disp">İstanbul</figcaption></figure>
+      <figure class="shot"><img src="img/oyun-4-kapadokya.jpg" alt="Kapadokya" loading="lazy"><figcaption class="disp">Kapadokya</figcaption></figure>
+      <figure class="shot"><img src="img/oyun-5-trabzon.jpg" alt="Trabzon" loading="lazy"><figcaption class="disp">Trabzon</figcaption></figure>
+      <figure class="shot"><img src="img/oyun-6-erzurum.jpg" alt="Erzurum" loading="lazy"><figcaption class="disp">Erzurum</figcaption></figure>
+      <figure class="shot"><img src="img/2-harita.jpg" alt="81 il haritası" loading="lazy"><figcaption class="disp">81 il haritası</figcaption></figure>
+      <figure class="shot"><img src="img/3-kiyafet.jpg" alt="Kıyafet dolabı" loading="lazy"><figcaption class="disp">Dolap</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2 disp"><small>81 il</small>Memleketin de yolda</h2>
+    <p class="sub">Memleketini seç, koşuda karşına çıksın.</p>
+    <div class="cities">
+      <span class="city">Adana</span><span class="city">Ankara</span><span class="city">Antalya</span><span class="city">Bursa</span>
+      <span class="city">Diyarbakır</span><span class="city">Edirne</span><span class="city">Erzurum</span><span class="city">Gaziantep</span>
+      <span class="city">Hatay</span><span class="city">İstanbul</span><span class="city">İzmir</span><span class="city">Kars</span>
+      <span class="city">Konya</span><span class="city">Mardin</span><span class="city">Nevşehir</span><span class="city">Rize</span>
+      <span class="city">Samsun</span><span class="city">Trabzon</span><span class="city">Van</span><span class="city more">+62 il</span>
+    </div>
+
+    <div class="promise">
+      <div class="pill"><b style="background:var(--grn)" aria-hidden="true">✓</b>Üyelik yok</div>
+      <div class="pill"><b style="background:var(--yel)" aria-hidden="true">✓</b>Araya giren reklam yok</div>
+      <div class="pill"><b style="background:var(--org)" aria-hidden="true">✓</b>İnternetsiz de oynanır</div>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="oyna">
+  <div class="bunting b2" style="margin-top:-70px;margin-bottom:46px"></div>
+  <div class="wrap">
+    <img class="big" src="img/simge-512.png" alt="Hamam Böceği simgesi">
+    <h2 class="h2 disp">Hazır mısın? Terlik değil!</h2>
+    <p class="sub" style="color:#5a4a00">Oyun şu an kapalı testte. Çok yakında Google Play ve App Store'da.</p>
+    <div class="ctas" style="margin-top:26px">
+      <a class="btn ghost disp" href="mailto:getkanca@gmail.com">Bize yaz</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hamam Böceği: 81 İl</span>
+    <nav>
+      <a href="https://sites.google.com/view/hamambocegi81">Gizlilik politikası</a>
+      <a href="mailto:getkanca@gmail.com">İletişim</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var imgs=document.querySelectorAll('#phone img'),i=0;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  setInterval(function(){imgs[i].classList.remove('on');i=(i+1)%imgs.length;imgs[i].classList.add('on')},2800);
+})();
+</script>
 </body>
 </html>
